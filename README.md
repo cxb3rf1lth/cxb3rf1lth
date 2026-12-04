@@ -3,12 +3,12 @@
 <div align="center">
 
 ```
-+-+-+-+-+-+-+-+-+-+-+
-|c|x|b|3|r|f|1|l|t|h|
-+-+-+-+-+-+-+-+-+-+-+
+          |   __ /    _|_ | | |   |    
+  _|\ \ /  _ \ _ \  _|_|  | |  _|   \  
+\__| _\_\_.__/___/_|_|   _|_|\__|_| _|
 ```
 
-<sub>🎲 Randomly generated banner using figlet font: **digital** | Updates on every commit</sub>
+<sub>🎲 Randomly generated banner using figlet font: **smshadow** | Updates on every commit</sub>
 
 </div>
 
