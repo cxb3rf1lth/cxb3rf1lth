@@ -3,16 +3,23 @@
 <div align="center">
 
 ```
-          _   ___        _  , _      _     
-         | | /   \      | |/|| |    | |    
- __      | |   __/ ,_   | | || |_|_ | |    
-/    /\/ |/ \_   \/  |  |/  ||/  |  |/ \   
-\___/ /\_/\_/\___/   |_/|__/||__/|_/|   |_/
-                        |\                 
-                        |/
+                                                                      
+                    _|        _|_|_|                  _|_|    _|  _|  
+  _|_|_|  _|    _|  _|_|_|          _|  _|  _|_|    _|      _|_|  _|  
+_|          _|_|    _|    _|    _|_|    _|_|      _|_|_|_|    _|  _|  
+_|        _|    _|  _|    _|        _|  _|          _|        _|  _|  
+  _|_|_|  _|    _|  _|_|_|    _|_|_|    _|          _|        _|  _|  
+                                                                      
+                                                                      
+                    
+  _|      _|        
+_|_|_|_|  _|_|_|    
+  _|      _|    _|  
+  _|      _|    _|  
+    _|_|  _|    _|
 ```
 
-<sub>🎲 Randomly generated banner using figlet font: **script** | Updates on every commit</sub>
+<sub>🎲 Randomly generated banner using figlet font: **block** | Updates on every commit</sub>
 
 </div>
 
